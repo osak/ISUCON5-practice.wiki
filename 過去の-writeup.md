@@ -41,4 +41,4 @@
     * H2Oはプロセスではなくスレッドベースで並列処理するため速い
 
 ### ISUCON5 予選
-調べて貯めてく
+* [予選通過チームリストとそのwriteup](https://docs.google.com/a/indeed.com/spreadsheets/d/1WPpb3dqEtOuCCK6sUGv-do7eYtDc8SZ1123DMk3m52M/edit?usp=sharing)
